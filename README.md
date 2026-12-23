@@ -31,6 +31,7 @@
 
 [![Research Lab](https://img.shields.io/badge/Research%20Lab-Project%20Page-222222?logo=githubpages&logoColor=white)](https://a1mohamad.github.io/research/lung-disease-detection/index.html)
 [![Kaggle Dataset](https://img.shields.io/badge/Kaggle-COVID--19%20Radiography-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database)
+[![Research Notebook](https://img.shields.io/badge/Kaggle-Research%20Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/work/collections/19845443)
 
 **Contact and Profiles**
 
@@ -102,6 +103,7 @@ The public deployment is split across purpose-built services instead of one mono
 | Prediction database | [Render PostgreSQL](https://render.com/docs/databases) | Managed Postgres backing normalized prediction logs |
 | Image artifacts | [Supabase Storage](https://supabase.com/storage) | Durable source, mask, ROI, and overlay image storage |
 | Research lab | [Research website page](https://a1mohamad.github.io/research/lung-disease-detection/index.html) | Portfolio research notes and experiment presentation |
+| Research Notebook | [Kaggle collection](https://www.kaggle.com/work/collections/19845443) | Published notebooks from the research series |
 | Dataset | [COVID-19 Radiography Database on Kaggle](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database) | Source chest X-ray dataset used by the research workflow |
 
 Production-style request flow:
@@ -684,6 +686,12 @@ The research dataset is organized around:
 - lung masks
 
 Dataset source: [COVID-19 Radiography Database on Kaggle](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database).
+
+### Research notebooks on Kaggle
+
+The [Research Notebook](https://www.kaggle.com/work/collections/19845443) collection contains the experiments published on Kaggle so far. Kaggle-ready copies are in [`deployment/research/`](deployment/research/).
+
+The [multitask segmentation companion](research/segmentation/02-companion-segmentation-checking_multitask_model-kaggle.ipynb) is an early prototype that uses one model to predict lung masks and image-level classes. The main segmentation track uses a dedicated U-Net Xception model.
 
 Deployment label contracts:
 
