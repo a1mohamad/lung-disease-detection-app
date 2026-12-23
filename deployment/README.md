@@ -72,6 +72,7 @@ deployment/
 |-- frontend/             compiled static React app
 |-- kafka_pipeline/       optional event producer and consumers
 |-- mlops/                MLflow, Airflow, retraining, release workflow
+|-- research/             Kaggle-ready research notebooks
 |-- reviewed_data/        reviewed-data manifest contract and examples
 |-- saved_models/         local model artifacts and metadata
 |-- scripts/onnx/         ONNX export and validation utilities

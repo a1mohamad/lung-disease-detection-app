@@ -44,6 +44,8 @@ Public research presentation: [lung disease detection research lab](https://a1mo
 
 ---
 
+Browse the [Research Notebook Kaggle collection](https://www.kaggle.com/work/collections/19845443) for the experiments published so far. Kaggle-ready copies are available under [`deployment/research/`](../deployment/research/).
+
 ## Dataset Classes
 
 Dataset source: [COVID-19 Radiography Database on Kaggle](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database).
@@ -111,6 +113,8 @@ The segmentation notebooks train and validate a U-Net style model with an Xcepti
 - mask artifacts
 - overlay artifacts
 - mask-aware classifier preprocessing
+
+The [multitask segmentation companion](segmentation/02-companion-segmentation-checking_multitask_model-kaggle.ipynb) uses a shared encoder to predict a lung mask and an image-level class. It records the prototype that preceded the dedicated segmentation model.
 
 ### Optuna
 
