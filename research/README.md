@@ -44,7 +44,9 @@ Public research presentation: [lung disease detection research lab](https://a1mo
 
 ---
 
-Browse the [Research Notebook Kaggle collection](https://www.kaggle.com/work/collections/19845443) for the experiments published so far. Kaggle-ready copies are available under [`deployment/research/`](../deployment/research/).
+Browse the [Research Notebook Kaggle collection](https://www.kaggle.com/work/collections/19845443) for the experiments published so far. Kaggle-ready notebooks sit alongside the standalone notebooks in `research/`, with matching copies in [`deployment/research/`](../deployment/research/).
+
+You can inspect the saved notebook outputs without rerunning training.
 
 ## Dataset Classes
 
